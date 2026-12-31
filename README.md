@@ -1,24 +1,49 @@
-# Haryo Seno Raihan Maulana Luqman
+<div align="center">
+  <img src="assets/terminal-hero.svg" alt="xenoo-droid One Dark terminal profile" width="100%" />
+</div>
 
-Data Science undergraduate at Telkom University Surabaya focused on applied machine learning, reproducible pipelines, and practical developer tools. Currently transitioning from Data Science fundamentals toward Applied ML & AI Engineering.
+<p align="center">
+  <a href="https://github.com/xenoo-droid?tab=repositories"><img src="https://img.shields.io/badge/GitHub-xenoo--droid-282c34?style=flat-square&logo=github&logoColor=abb2bf" alt="GitHub" /></a>
+  <a href="https://xenoo-droid.github.io/allocata/"><img src="https://img.shields.io/badge/Live_App-Allocata_PWA-282c34?style=flat-square&logo=pwa&logoColor=61afef" alt="Allocata PWA" /></a>
+  <img src="https://img.shields.io/badge/Theme-One_Dark-282c34?style=flat-square&logoColor=c678dd" alt="One Dark" />
+</p>
 
-## Selected Projects
+### `$ ls -la ~/projects`
 
-| Project | Focus | Stack |
-| --- | --- | --- |
-| [datavidia-11_machine-learning-competition_solutions](https://github.com/xenoo-droid/datavidia-11_machine-learning-competition_solutions) | Four competition tasks spanning tabular ML, zero-label vision, sequence transduction, and blind segmentation | Python, LightGBM, CatBoost, PyTorch |
-| [pyspark_ml_pipeline_uci_benchmark](https://github.com/xenoo-droid/pyspark_ml_pipeline_uci_benchmark) | Distributed RDD exploration, cross-validation, and class-imbalance benchmark on UCI Covertype | PySpark, MLlib, Python |
-| [word_search_backtracking](https://github.com/xenoo-droid/word_search_backtracking) | Iterative vs. recursive backtracking solver with empirical complexity benchmark, packaging, and CI | Python, pytest, GitHub Actions |
-| [project_DL_IPSD](https://github.com/xenoo-droid/project_DL_IPSD) | 5-fold Mpox skin lesion classification comparing SimpleCNN, ModifiedCNN, and ConvNeXt-Tiny | PyTorch, Computer Vision |
-| [allocata](https://github.com/xenoo-droid/allocata) | Offline-first personal finance PWA and Android wrapper with encrypted cross-device sync | TypeScript, Preact, Vite |
-| [learn-ai-workflow](https://github.com/xenoo-droid/learn-ai-workflow) | Structured self-study roadmap and automated progress tracking toward Applied ML & AI Engineering | Python, Jupyter, GitHub Actions |
+| Permissions | Project | Focus | Highlight |
+| --- | --- | --- | --- |
+| `drwxr-xr-x` | [datavidia-11](https://github.com/xenoo-droid/datavidia-11_machine-learning-competition_solutions) | ML competition solutions (4 tasks) | Tabular, vision, sequence, panoptic · MIT · CI |
+| `drwxr-xr-x` | [pyspark-uci-benchmark](https://github.com/xenoo-droid/pyspark_ml_pipeline_uci_benchmark) | Distributed MLlib pipeline on UCI Covertype | RF imbalance Macro F1 0.8749 · MIT · CI |
+| `drwxr-xr-x` | [word-search-backtracking](https://github.com/xenoo-droid/word_search_backtracking) | Iterative vs. recursive backtracking solver | Packaged `src/` CLI · pytest CI · MIT |
+| `drwxr-xr-x` | [project-dl-ipsd](https://github.com/xenoo-droid/project_DL_IPSD) | 5-fold Mpox skin lesion classification | ConvNeXt-Tiny Macro F1 0.807 · PyTorch |
+| `drwxr-xr-x` | [allocata](https://github.com/xenoo-droid/allocata) | Offline-first personal finance PWA + Android | Live GitHub Pages · E2E encrypted sync |
+| `drwxr-xr-x` | [learn-ai-workflow](https://github.com/xenoo-droid/learn-ai-workflow) | 5-world AI & ML self-study system | Automated progress CI · roadmap to Mini-Jarvis |
 
-## Core Stack
+### `$ cat stack.txt`
 
-- Data & ML: Python, NumPy, Pandas, Polars, scikit-learn, PyTorch, PySpark, SQL
-- Engineering: Git, pytest, GitHub Actions, TypeScript, Android (Kotlin)
+<p>
+  <img src="https://img.shields.io/badge/Python-282c34?style=flat-square&logo=python&logoColor=e5c07b" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-282c34?style=flat-square&logo=pytorch&logoColor=e06c75" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/PySpark-282c34?style=flat-square&logo=apachespark&logoColor=e5c07b" alt="PySpark" />
+  <img src="https://img.shields.io/badge/scikit--learn-282c34?style=flat-square&logo=scikitlearn&logoColor=61afef" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Polars-282c34?style=flat-square&logo=polars&logoColor=56b6c2" alt="Polars" />
+  <img src="https://img.shields.io/badge/NumPy-282c34?style=flat-square&logo=numpy&logoColor=61afef" alt="NumPy" />
+  <img src="https://img.shields.io/badge/SQL-282c34?style=flat-square&logo=mysql&logoColor=56b6c2" alt="SQL" />
+  <img src="https://img.shields.io/badge/TypeScript-282c34?style=flat-square&logo=typescript&logoColor=61afef" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Preact-282c34?style=flat-square&logo=preact&logoColor=c678dd" alt="Preact" />
+  <img src="https://img.shields.io/badge/Kotlin-282c34?style=flat-square&logo=kotlin&logoColor=c678dd" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/pytest-282c34?style=flat-square&logo=pytest&logoColor=98c379" alt="pytest" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-282c34?style=flat-square&logo=githubactions&logoColor=61afef" alt="GitHub Actions" />
+</p>
 
-## Links
+### `$ git log --graph --snake`
 
-- GitHub: [github.com/xenoo-droid](https://github.com/xenoo-droid)
-- Live app: [Allocata PWA](https://xenoo-droid.github.io/allocata/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xenoo-droid/xenoo-droid/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xenoo-droid/xenoo-droid/output/snake-light.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/xenoo-droid/xenoo-droid/output/snake-dark.svg" width="100%" />
+</picture>
+
+<p align="center">
+  <sub><code>xenoo-droid@github:~$ exit 0</code></sub>
+</p>

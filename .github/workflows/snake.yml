@@ -1,0 +1,34 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#c678dd&color_dots=#2c313c,#2d4f4a,#3c7a57,#63a86b,#98c379
+            dist/snake-light.svg?color_snake=#a626a4&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
+
+      - name: Publish SVGs to output branch
+        run: |
+          git init -b output dist
+          git -C dist config user.name "github-actions[bot]"
+          git -C dist config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C dist add snake-dark.svg snake-light.svg
+          git -C dist commit -m "Update contribution snake"
+          git -C dist push --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output
