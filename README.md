@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/terminal-hero.svg" alt="xenoo-droid One Dark terminal profile" width="100%" />
+  <img src="assets/terminal-hero.svg" alt="xenoo-droid One Dark Windows Terminal PowerShell profile" width="100%" />
 </div>
 
 <p align="center">
@@ -8,18 +8,18 @@
   <img src="https://img.shields.io/badge/Theme-One_Dark-282c34?style=flat-square&logoColor=c678dd" alt="One Dark" />
 </p>
 
-### `$ ls -la ~/projects`
+### `PS > Get-ChildItem .\projects`
 
-| Permissions | Project | Focus | Highlight |
-| --- | --- | --- | --- |
-| `drwxr-xr-x` | [datavidia-11](https://github.com/xenoo-droid/datavidia-11_machine-learning-competition_solutions) | ML competition solutions (4 tasks) | Tabular, vision, sequence, panoptic · MIT · CI |
-| `drwxr-xr-x` | [pyspark-uci-benchmark](https://github.com/xenoo-droid/pyspark_ml_pipeline_uci_benchmark) | Distributed MLlib pipeline on UCI Covertype | RF imbalance Macro F1 0.8749 · MIT · CI |
-| `drwxr-xr-x` | [word-search-backtracking](https://github.com/xenoo-droid/word_search_backtracking) | Iterative vs. recursive backtracking solver | Packaged `src/` CLI · pytest CI · MIT |
-| `drwxr-xr-x` | [project-dl-ipsd](https://github.com/xenoo-droid/project_DL_IPSD) | 5-fold Mpox skin lesion classification | ConvNeXt-Tiny Macro F1 0.807 · PyTorch |
-| `drwxr-xr-x` | [allocata](https://github.com/xenoo-droid/allocata) | Offline-first personal finance PWA + Android | Live GitHub Pages · E2E encrypted sync |
-| `drwxr-xr-x` | [learn-ai-workflow](https://github.com/xenoo-droid/learn-ai-workflow) | 5-world AI & ML self-study system | Automated progress CI · roadmap to Mini-Jarvis |
+| Project | Focus | Highlight |
+| --- | --- | --- |
+| [datavidia-11](https://github.com/xenoo-droid/datavidia-11_machine-learning-competition_solutions) | ML competition solutions (4 tasks) | Tabular, vision, sequence, panoptic · MIT · CI |
+| [pyspark-uci-benchmark](https://github.com/xenoo-droid/pyspark_ml_pipeline_uci_benchmark) | Distributed MLlib pipeline on UCI Covertype | RF imbalance Macro F1 0.8749 · MIT · CI |
+| [word-search-backtracking](https://github.com/xenoo-droid/word_search_backtracking) | Iterative vs. recursive backtracking solver | Packaged `src/` CLI · pytest CI · MIT |
+| [project-dl-ipsd](https://github.com/xenoo-droid/project_DL_IPSD) | 5-fold Mpox skin lesion classification | ConvNeXt-Tiny Macro F1 0.807 · PyTorch |
+| [allocata](https://github.com/xenoo-droid/allocata) | Offline-first personal finance PWA + Android | Live GitHub Pages · E2E encrypted sync |
+| [learn-ai-workflow](https://github.com/xenoo-droid/learn-ai-workflow) | 5-world AI & ML self-study system | Automated progress CI · roadmap to Mini-Jarvis |
 
-### `$ cat stack.txt`
+### `PS > Get-Content .\stack.txt`
 
 <p>
   <img src="https://img.shields.io/badge/Python-282c34?style=flat-square&logo=python&logoColor=e5c07b" alt="Python" />
@@ -36,7 +36,7 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-282c34?style=flat-square&logo=githubactions&logoColor=61afef" alt="GitHub Actions" />
 </p>
 
-### `$ git log --graph --snake`
+### `PS > git log --graph --snake`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xenoo-droid/xenoo-droid/output/snake-dark.svg" />
@@ -45,5 +45,5 @@
 </picture>
 
 <p align="center">
-  <sub><code>xenoo-droid@github:~$ exit 0</code></sub>
+  <sub><code>PS C:\xenoo-droid&gt; exit 0</code></sub>
 </p>
