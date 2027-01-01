@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/xenoo-droid?tab=repositories"><img src="https://img.shields.io/badge/GitHub-xenoo--droid-282c34?style=flat-square&logo=github&logoColor=abb2bf" alt="GitHub" /></a>
   <a href="https://xenoo-droid.github.io/allocata/"><img src="https://img.shields.io/badge/Live_App-Allocata_PWA-282c34?style=flat-square&logo=pwa&logoColor=61afef" alt="Allocata PWA" /></a>
-  <a href="https://www.linkedin.com/in/haryo-s%C3%A9no-213a6238a/"><img src="https://img.shields.io/badge/LinkedIn-Haryo_Seno-282c34?style=flat-square&logo=linkedin&logoColor=61afef" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/haryo-seno/"><img src="https://img.shields.io/badge/LinkedIn-Haryo_Seno-282c34?style=flat-square&logo=linkedin&logoColor=61afef" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Theme-One_Dark-282c34?style=flat-square&logoColor=c678dd" alt="One Dark" />
 </p>
 
